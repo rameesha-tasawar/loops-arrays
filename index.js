@@ -24,6 +24,13 @@ while (name.length < 3){
 }
 console.log(name);
 
+// do-while loop
+let count = 1;
+do {
+    console.log("Count is:" + count);
+    count++;
+} while (count <= 3);
+
 // Table Loop Function
 function tableloop(){
     let table = document.getElementById("table").value;
@@ -92,3 +99,19 @@ pageStack(() => {
     console.log("This is a function inside a function");
 });
 
+// Objects
+let student={
+    name:"Ali",
+    courses:["Maths", "English", "Urdu"],
+    age:20,
+    isGraduated:true,
+    carInfo: {
+        name: "Honda",
+    },
+}
+console.log(student);
+console.log(student.name);
+student.name="Zeeshan";
+student.institute="Saylani";
+console.log(student.courses);
+console.log(student.carInfo.name)
